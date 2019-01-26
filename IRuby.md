@@ -54,3 +54,5 @@ Installing ri documentation for iruby-0.3
 Done installing documentation for bond, multi_json, mimemagic, data_uri, iruby after 1 seconds
 8 gems installed
 ```
+-`$ which iruby` で確認。`/usr/local/bin/iruby`が返ってくるのでOK。
+-`iruby register --force`を実行し、`jupyter-notebook`で開いてみる
