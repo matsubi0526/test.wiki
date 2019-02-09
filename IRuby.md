@@ -56,4 +56,4 @@ Done installing documentation for bond, multi_json, mimemagic, data_uri, iruby a
 ```
 -`$ which iruby` で確認。`/usr/local/bin/iruby`が返ってくるのでOK。
 
--`iruby register --force`を実行し、`jupyter-notebook`で開いてみる
+-`$ iruby register --force`を実行し、`jupyter-notebook`で開いてみる
